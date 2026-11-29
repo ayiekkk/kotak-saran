@@ -13,11 +13,11 @@ return new class extends Migration
     {
         Schema::create('recap_report', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('rekap_divisi_id')
+            $table->foreignId('recap_division_id')
                 ->constrained('recap_division')
                 ->cascadeOnDelete();
 
-            $table->foreignId('laporan_id')
+            $table->foreignId('report_id')
                 ->unique()
                 ->constrained('reports')
                 ->restrictOnDelete();

@@ -14,8 +14,8 @@ return new class extends Migration
         Schema::create('recaps', function (Blueprint $table) {
             $table->id();
             $table->foreignId('user_id')->constrained('users')->restrictOnDelete();
-            $table->date('periode_mulai');
-            $table->date('periode_selesai');
+            $table->date('period_start');
+            $table->date('period_end');
             $table->timestamp('exported_at');
             $table->timestamps();
         });

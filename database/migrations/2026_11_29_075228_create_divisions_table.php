@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('divisions', function (Blueprint $table) {
             $table->id();
-            $table->string('nama_divisi', 100)->unique();
+            $table->string('name', 100)->unique();
             $table->timestamps();
         });
     }

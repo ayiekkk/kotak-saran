@@ -13,12 +13,12 @@ return new class extends Migration
     {
         Schema::create('recap_division', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('rekap_id')->constrained('recaps')->cascadeOnDelete();
-            $table->foreignId('divisi_id')->constrained('divisions')->restrictOnDelete();
+            $table->foreignId('recap_id')->constrained('recaps')->cascadeOnDelete();
+            $table->foreignId('division_id')->constrained('divisions')->restrictOnDelete();
             $table->string('file_path');
             $table->timestamps();
 
-            $table->unique(['rekap_id', 'divisi_id']);
+            $table->unique(['recap_id', 'division_id']);
         });
     }
 
