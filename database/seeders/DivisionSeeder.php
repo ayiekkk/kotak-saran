@@ -1,0 +1,25 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\Division;
+use Illuminate\Database\Seeder;
+
+class DivisionSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $divisions = [
+            'Kesiswaan',
+            'Kurikulum',
+            'Humas',
+            'Sarana dan Prasarana',
+        ];
+
+        foreach ($divisions as $division) {
+            Division::firstOrCreate([
+                'name' => $division,
+            ]);
+        }
+    }
+}
