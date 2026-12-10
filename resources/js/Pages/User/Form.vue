@@ -5,6 +5,7 @@ import { useForm, router } from '@inertiajs/vue3';
 const dropdownTerbuka = ref(false);
 const tampilKonfirmasi = ref(false);
 
+// Backend SetUp Area
 const daftarKategori = [
     'Kesiswaan',
     'Sarana & Prasarana',
@@ -13,6 +14,7 @@ const daftarKategori = [
     'Tidak Mengetahui'
 ];
 
+// Backend SetUp Area
 const form = useForm({
     judul: '',
     kategori: '',
@@ -30,6 +32,7 @@ const bukaKonfirmasi = () => {
     tampilKonfirmasi.value = true;
 };
 
+// Backend SetUp Area
 const prosesKirim = () => {
     tampilKonfirmasi.value = false;
     router.visit('/sent');
@@ -48,6 +51,7 @@ const prosesKirim = () => {
                     Sampaikan ide, saran, dan aspirasimu seputar lingkungan, fasilitas, maupun kegiatan belajar secara terbuka dan konstruktif.
                 </p>
 
+                <!-- Backend SetUp Area -->
                 <form @submit.prevent="bukaKonfirmasi" class="w-full flex flex-col gap-5">
                     <div class="relative">
                         <label class="absolute -top-2.5 left-3 bg-white px-1.5 text-[11px] font-medium text-gray-500">Judul (opsional)</label>
@@ -101,6 +105,7 @@ const prosesKirim = () => {
                 <div class="absolute -bottom-16 -left-16 w-64 h-36 bg-[#2A3382] rounded-tr-[100%]"></div>
             </div>
 
+            <!-- Backend SetUp Area -->
             <div v-if="tampilKonfirmasi" class="fixed inset-0 z-50 flex items-center justify-center bg-black/50 px-6">
                 <div class="w-full max-w-[330px] bg-[#ECECEF] rounded-[28px] p-6 shadow-2xl text-left">
                     <h2 class="text-2xl font-normal text-gray-900 leading-snug mb-3.5">Kirim Aspirasi<br />Sekarang?</h2>
